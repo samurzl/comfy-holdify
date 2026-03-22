@@ -1,0 +1,16 @@
+[project]
+name = "comfy-holdify"
+version = "0.1.0"
+description = "ComfyUI custom node for masked RAFT keyframe hold selection."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "torchvision>=0.12",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["hold_logic", "nodes"]
